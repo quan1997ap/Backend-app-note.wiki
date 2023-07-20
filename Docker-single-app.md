@@ -86,3 +86,9 @@ Where is Docker storing my data when I use a volume?
 ```
    docker run -it ubuntu
 ```
+
+
+## 7. Look at the logs for the container
+```
+   docker logs -f <container-id>
+```
