@@ -53,3 +53,15 @@ The -d flag (short for --detach) runs the container in the background. The -p fl
 ```
    docker ps
 ```
+
+## 6. Stop and remove
+Use Docker Desktop or docker ps to get the ID and then
+```
+   docker rm -f <id>
+```
+
+## 7. Dive into the volume
+Where is Docker storing my data when I use a volume?
+```
+   docker volume inspect todo-db
+```
