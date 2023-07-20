@@ -23,7 +23,7 @@ Build + run docker: https://docs.docker.com/get-started/02_our_app/#build-the-ap
    EXPOSE 3000
 
 ```
-## 3. build
+## 3. Build new container image
 Run trong thuc muc chua dockerfile
 "." la thu muc hien tai
 
