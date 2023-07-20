@@ -6,7 +6,7 @@ Build + run docker: https://docs.docker.com/get-started/02_our_app/#build-the-ap
 ```
 
 ## 2. Dockerfile
-**2.1 Create file trong thu muc root cua du an**
+### **2.1 Create file trong thu muc root cua du an**
 ```
    cd /path/to/app
    touch Dockerfile
