@@ -12,7 +12,7 @@ Build + run docker: https://docs.docker.com/get-started/02_our_app/#build-the-ap
    touch Dockerfile
 ```
 
-**2.2 Edit file content**
+> **2.2 Edit file content**
 ```
    # syntax=docker/dockerfile:1  
    FROM node:18-alpine
@@ -39,3 +39,11 @@ After Docker downloaded the image, the instructions from the Dockerfile copied i
 Finally, the -t flag tags your image. Think of this simply as a human-readable name for the final image. Since you named the image getting-started, you can refer to that image when you run a container.
 
 The . at the end of the docker build command tells Docker that it should look for the Dockerfile in the current directory.
+
+
+## 4. Start an app container
+```
+    docker run -dp 127.0.0.1:3000:3000 getting-started
+```
+
+The -d flag (short for --detach) runs the container in the background. The -p flag (short for --publish) creates a port mapping between the host and the container. The -p flag take a string value in the format of HOST:CONTAINER, where HOST is the address on the host, and CONTAINER is the port on the container. The command shown here publishes the container’s port 3000 to 127.0.0.1:3000 (localhost:3000) on the host. Without the port mapping, you wouldn’t be able to access the application from the host.
