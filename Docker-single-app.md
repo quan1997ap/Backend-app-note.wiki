@@ -88,7 +88,44 @@ Where is Docker storing my data when I use a volume?
 ```
 
 
-## 7. Look at the logs for the container
+## 8. Look at the logs for the container
 ```
    docker logs -f <container-id>
 ```
+
+## 9. Container networking
+## Muc dich
+* There’s a good chance you’d have to scale APIs and front-ends differently than databases.
+* Separate containers let you version and update versions in isolation.
+* While you may use a container for the database locally, you may want to use a managed service for the database in production. You don’t want to ship your database engine with your app then.
+* Running multiple processes will require a process manager (the container only starts one process), which adds complexity to container startup/shutdown.
+
+There are two ways to put a container on a network:
+* Assign the network when starting the container.
+* Connect an already running container to a network.
+
+### 9.1 Create the network + attach the MySQL container at startup
+
+**Step1: Create the network.**
+```
+docker network create todo-app
+```
+
+**Step 2: Start a MySQL container and attach it to the network + set Environment variables**
+```
+docker run -d \
+     --network todo-app --network-alias mysql \
+     -v todo-mysql-data:/var/lib/mysql \
+     -e MYSQL_ROOT_PASSWORD=secret \
+     -e MYSQL_DATABASE=todos \
+     mysql:8.0
+```
+
+**Step 3: Check result**
+Access docker and show list DB
+```
+   docker exec -it <mysql-container-id> mysql -u root -p
+   SHOW DATABASES;
+
+   exit
+````
