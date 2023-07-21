@@ -61,3 +61,34 @@ volumes:
     127.0.0.1:3000:3000
   ```
 * volumes 
+
+## 3. Run the application stack
+
+* 3.1 Make sure no other copies of the app/db are running first (docker ps and docker rm -f <ids>).
+
+* 3.2 Start up the application stack
+We’ll add the -d flag to run everything in the background.
+
+```
+docker compose up -d
+```
+
+* 3.3 View log
+```
+docker compose logs -f
+
+or - log of service app
+
+docker compose logs -f app
+```
+
+## 4. Tear it all down
+```
+   docker compose down
+```
+
+If you want to remove the volumes ( add the --volumes flag )
+
+```
+   docker compose down --volumes
+```
