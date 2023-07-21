@@ -69,7 +69,7 @@ Give the volume a name, and mount it to /etc/todos in the container, which captu
 Tao mout tu **/etc/todos** ( trong container ) ra **/etc/todos** ben ngoai
 ```
    docker run -dp 127.0.0.1:3000:3000 --mount type=volume,src=todo-db,target=/etc/todos getting-started
-``
+```
 
 > **7.2 Mount detail**
 Where is Docker storing my data when I use a volume?
@@ -87,12 +87,12 @@ Where is Docker storing my data when I use a volume?
 ```
 
 
-## 8. Look at the logs for the container
+## 9. Look at the logs for the container
 ```
    docker logs -f <container-id>
 ```
 
-## 9. Container networking
+## 10. Container networking
 ## Muc dich
 * There’s a good chance you’d have to scale APIs and front-ends differently than databases.
 * Separate containers let you version and update versions in isolation.
@@ -103,7 +103,7 @@ There are two ways to put a container on a network:
 * Assign the network when starting the container.
 * Connect an already running container to a network.
 
-### 9.1 Create the network + attach the MySQL container at startup
+### 10.1 Create the network + attach the MySQL container at startup
 
 **Step1: Create the network.**
 ```
