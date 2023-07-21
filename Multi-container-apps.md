@@ -5,3 +5,12 @@
 * Running multiple processes will require a process manager (the container only starts one process), which adds complexity to container startup/shutdown.
 
 ## Container networking
+
+## Install Docker Compose
+
+https://docs.docker.com/compose/install/linux/
+After installation, you should be able to run the following and see version information.
+
+```
+   docker compose version
+```
