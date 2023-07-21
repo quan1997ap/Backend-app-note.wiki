@@ -64,15 +64,19 @@ Use Docker Desktop or docker ps to get the ID and then
 https://docs.docker.com/get-started/05_persisting_data/
 
 > **7.1 Mount file**
-Give the volume a name, and mount it to /etc/todos in the container, which captures all files created at the path
 
-Tao mout tu **/etc/todos** ( trong container ) ra **/etc/todos** ben ngoai
+* Give the volume a name, and mount it to /etc/todos in the container, which captures all files created at the path
+
+* Tao mout tu **/etc/todos** ( trong container ) ra **/etc/todos** ben ngoai
+
 ```
    docker run -dp 127.0.0.1:3000:3000 --mount type=volume,src=todo-db,target=/etc/todos getting-started
 ```
 
 > **7.2 Mount detail**
-Where is Docker storing my data when I use a volume?
+
+* Where is Docker storing my data when I use a volume?
+
 ```
    docker volume inspect todo-db
 ```
