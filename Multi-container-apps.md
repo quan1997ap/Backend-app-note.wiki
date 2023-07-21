@@ -6,11 +6,39 @@
 
 ## Container networking
 
-## Install Docker Compose
+## 1. Install Docker Compose
 
 https://docs.docker.com/compose/install/linux/
+
 After installation, you should be able to run the following and see version information.
 
 ```
    docker compose version
 ```
+
+
+## 2. Create the Compose file
+
+**Step 1:** At the root of the /getting-started/app folder, create a file named docker-compose.yml.
+
+**Step 2:** Define the app service : https://docs.docker.com/get-started/08_using_compose/
+
+```
+services:
+  app:
+    image: node:18-alpine
+    command: sh -c "yarn install && yarn run dev"
+    ports:
+      - 127.0.0.1:3000:3000
+    working_dir: /app
+    volumes:
+      - ./:/app
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_USER: root
+      MYSQL_PASSWORD: secret
+      MYSQL_DB: todos
+```
+
+* 'services': Danh sach cac service se dinh nghia
+
