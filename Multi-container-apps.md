@@ -38,7 +38,26 @@ services:
       MYSQL_USER: root
       MYSQL_PASSWORD: secret
       MYSQL_DB: todos
+
+  mysql:
+    image: mysql:8.0
+    volumes:
+      - todo-mysql-data:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: secret
+      MYSQL_DATABASE: todos
+
+volumes:
+  todo-mysql-data:
 ```
 
-* 'services': Danh sach cac service se dinh nghia
+* services: Danh sach cac service se dinh nghia (The name will automatically become a network alias, which will be useful when defining our MySQL service )
 
+* app: Ten service con
+* image  + command
+* ports
+  +  Sort + Long synctax : https://docs.docker.com/compose/compose-file/05-services/#long-syntax-3
+  ```
+    127.0.0.1:3000:3000
+  ```
+* volumes 
