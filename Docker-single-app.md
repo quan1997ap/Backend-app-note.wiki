@@ -12,6 +12,11 @@ Build + run docker: https://docs.docker.com/get-started/02_our_app/#build-the-ap
    touch Dockerfile
 ```
 
+**Print Working Directory**
+``` 
+   pwd
+```
+
 > **2.2 Edit file content**
 ```
    # syntax=docker/dockerfile:1  
