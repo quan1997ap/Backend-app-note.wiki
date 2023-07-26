@@ -9,3 +9,5 @@
 > * [Https](https://github.com/quan1997ap/Backend-app-note/wiki/Http--=--Https)
 
 ### **2. Java**
+> * [Backend Java Setup](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
+
