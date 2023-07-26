@@ -1,11 +1,14 @@
-## 1. Install Java
-### 1.1  Download Java 8 ( jdk ) and Install
+# 1. Install Java
+
+## 1.1  Download Java 8 ( jdk ) and Install
 https://laptrinhjavaweb.com/huong-dan-cai-dat-phan-mem-4
 
-### 1.2  Install maven in windows
+
+## 1.2  Install maven in windows
 https://mkyong.com/maven/how-to-install-maven-in-windows/
 
 **Bước 1:** JDK and JAVA_HOME ( Sau bước 1.1 => add JAVA_HOME - Chú ý lấy path tương ứng)
+
 ![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/ca7fe26d-a5f4-49f2-a2f6-afbaaeaf6574)
 
 **Bước 2:** Download Apache Maven
@@ -18,8 +21,13 @@ https://mkyong.com/maven/how-to-install-maven-in-windows/
 
 **Bước 5:** Verification
 
-### 1.3 Download Tomcat 8 and Install
 ```
     mvn –version 
 ```
+
+
+
+## 1.3 Download Tomcat 8 and Install
+
+
 
