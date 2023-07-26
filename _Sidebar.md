@@ -13,5 +13,5 @@
 ### **3. Java**
 > * [Backend Java Setup](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
 
-### **3. Nodejs**
+### **4. Nodejs / Nest js**
 > * [Deploy nodejs - PM2 ](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
