@@ -30,4 +30,9 @@ https://mkyong.com/maven/how-to-install-maven-in-windows/
 ## 1.3 Install Tomcat 8
 
 
+## 1.4 Install & Crack Intellij 2018
+
+- Link download: https://drive.google.com/file/d/1DSb9x0CrPfqp_VZTxh_PEnmjHl7m9_I_/view?usp=sharing
+
+- Hướng dẫn crack: https://docs.google.com/document/d/1vUeiFUnUOOLJAY4f8pbjrtBfLJuRiqlRqgUQrxaj-l4/edit?usp=sharing
 
