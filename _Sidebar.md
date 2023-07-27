@@ -19,3 +19,6 @@
 > * [Deploy nodejs - PM2 ](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
 
 ### **5. AWS**
+
+
+### **6. Software**
