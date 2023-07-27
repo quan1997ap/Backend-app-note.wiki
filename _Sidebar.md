@@ -22,3 +22,4 @@
 
 
 ### **6. Software**
+> * [Xshell] (https://drive.google.com/file/d/1j2gXCs_2AqU5leFc7rb0TLUFVBtBBClK/view?usp=sharing)
