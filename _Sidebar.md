@@ -14,6 +14,7 @@
 
 ### **3. Java**
 > * [Backend Java Setup](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
+> * [Setup Keycloak](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Keycloak)
 
 ### **4. Nodejs / Nest js**
 > * [Deploy nodejs - PM2 ](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
