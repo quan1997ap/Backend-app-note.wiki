@@ -1,6 +1,6 @@
 1. Download JDK : https://www.oracle.com/java/technologies/downloads/#jdk20-windows
 2. Download Keycloak : https://www.keycloak.org/getting-started/getting-started-zip
-3. Vào thư mục bin : 
+3. Vào thư mục bin :  F:\Work\KeyCloak\keycloak-22.0.1\keycloak-22.0.1\bin
 ```
   kc.bat start-dev
 ```
