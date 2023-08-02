@@ -25,8 +25,11 @@
 
 
 # Setup vs docker
+
 1. Start docker desktop
+
 2. Pull image
+
 ```
   pull keycloak/keycloak:21.0
 ```
