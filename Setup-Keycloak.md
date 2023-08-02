@@ -6,3 +6,18 @@
 ```
 
 ![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/48e98904-bcbe-4066-b1e2-e0af825239ec)
+
+
+4. Setup Key cloak
+  4.1. Create Realm
+  4.2. Create Client
+  4.3. Create User
+  4.4. Run Client
+     - 'app.init.ts' => Sửa config tương ứng. 
+     - Version mới 
+      ```
+          config: {
+                url: 'http://localhost:8080',
+          .... 
+      ```
+  4.5.
