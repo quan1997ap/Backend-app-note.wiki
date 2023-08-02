@@ -50,3 +50,7 @@
 
 **Tạo User**
 ![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/1eaaaad6-4faa-4369-ba3e-512bbe356144)
+
+**Config Header**
+![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/d6c2605b-403e-4dda-8423-c0a924371826)
+
