@@ -41,3 +41,12 @@
 
 
 # Cấu hình
+
+**Tạo Realm**
+![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/f31efe49-8ec3-4c02-acd6-0fae28922f01)
+
+**Tạo Client**
+![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/4d207260-8c29-4db7-9841-a5a096e089e6)
+
+**Tạo User**
+![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/1eaaaad6-4faa-4369-ba3e-512bbe356144)
