@@ -17,7 +17,9 @@
 > * [Setup Keycloak](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Keycloak)
 
 ### **4. Nodejs / Nest js**
+> * [Install MongoDB](https://www.mongodb.com/docs/manual/installation/)
 > * [Deploy nodejs - PM2 ](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
+
 
 ### **5. AWS**
 
