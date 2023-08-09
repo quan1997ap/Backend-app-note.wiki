@@ -19,7 +19,7 @@
 ### **4. Nodejs / Nest js / Tomcat**
 > * [Install MongoDB](https://www.mongodb.com/docs/manual/installation/)
 > * [Deploy nodejs - PM2 ](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
-> * [Deploy Tomcat](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-Java-app)
+> * [Deploy Tomcat](https://github.com/quan1997ap/Backend-app-note/wiki/Setup-tomcat)
 
 ### **5. AWS**
 
