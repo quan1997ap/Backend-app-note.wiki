@@ -1,5 +1,10 @@
 https://hocdevops.com/devops-labs/docker-labs/bat-dau-docker-file/15-tao-docker-image-voi-chi-dan-lenh-expose/#:~:text=Trong%20Dockerfile%2C%20EXPOSE%20l%C3%A0%20m%E1%BB%99t,%C4%91%C6%B0%E1%BB%A3c%20khai%20b%C3%A1o%20khi%20ch%E1%BA%A1y.
 
+
+```
+   docker run -p [port ngoài host]:[port trong container] tên_image
+```
+
 Trong Dockerfile, EXPOSE là một chỉ thị được sử dụng để khai báo các cổng mạng mà container Docker sẽ lắng nghe khi chạy.
 
 Chỉ thị EXPOSE không mở các cổng trên host machine hoặc container, mà chỉ thông báo rằng container sẽ lắng nghe các cổng đã được khai báo khi chạy. 
