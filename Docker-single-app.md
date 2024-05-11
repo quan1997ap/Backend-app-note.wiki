@@ -2,7 +2,7 @@ Build + run docker: https://docs.docker.com/get-started/02_our_app/#build-the-ap
 
 ## 1. Chuan bi source code
 ```
-    git clone https://github.com/docker/getting-started.git
+    git clone https://github.com/docker/getting-started-app
 ```
 
 ## 2. Dockerfile
