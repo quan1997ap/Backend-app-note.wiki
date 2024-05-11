@@ -68,7 +68,8 @@ Ví dụ khi mình tạo một container từ image tomcat và kiểm tra thấy
 
 Tuy nhiên, một host có thể chứa nhiều docker container. Khi truy cập người ta chỉ quan tâm nó ở trên host nào và truy cập thông qua ip của host đó. Do đó ta cần expose port của container sang port của host.
 
-![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/44629d62-8861-4712-a201-c46f975a1ebf)
+![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/225d2421-72e4-4547-b53b-6149dad88b87)
+
 
 
 The -d flag (short for --detach) runs the container in the background. The -p flag (short for --publish) creates a port mapping between the host and the container. The -p flag take a string value in the format of HOST:CONTAINER, where HOST is the address on the host, and CONTAINER is the port on the container. The command shown here publishes the container’s port 3000 to 127.0.0.1:3000 (localhost:3000) on the host. Without the port mapping, you wouldn’t be able to access the application from the host.
