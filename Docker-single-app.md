@@ -18,6 +18,12 @@ Build + run docker: https://docs.docker.com/get-started/02_our_app/#build-the-ap
 ```
 
 > **2.2 Edit file content**
+- FROM : Sử dụng nodejs version 18 để build 
+- WORKDIR : cd vào Trong thư mục app của container 
+- COPY . . : COPY <src> <dest> Copy từ ngoài vào trong container 
+- RUN : Chạy lệnh. Nhập 1 mảng => cách nhau dấu cách ["node", "src/index.js"] => "node src/index.js" 
+- EXPOSE : mở port 3000 của container thông với 3000 của máy hiện tại
+
 ```
    # syntax=docker/dockerfile:1  
    FROM node:18-alpine
@@ -47,9 +53,23 @@ The . at the end of the docker build command tells Docker that it should look fo
 
 
 ## 4. Start an app container
+**docker run -p host_port:container_port images**
+
 ```
     docker run -dp 127.0.0.1:3000:3000 getting-started
 ```
+
+https://stackjava.com/docker/docker-expose-la-gi-huong-dan-exposing-port-docker-container.html#google_vignette
+
+Docker expose là hành động chuyển hướng port của docker container sang port của host chứa container.
+Mỗi container khi được tạo ra đều chạy trên một ip riêng (nó tương tự như một máy ảo riêng biệt).
+
+Ví dụ khi mình tạo một container từ image tomcat và kiểm tra thấy nó chạy trên ip 172.17.0.2 vậy muốn truy cập trang web của tomcat thì mình sẽ truy cập thông qua địa chỉ 172.17.0.2:8080 chứ không thể truy cập qua địa chỉ localhost:8080
+
+Tuy nhiên, một host có thể chứa nhiều docker container. Khi truy cập người ta chỉ quan tâm nó ở trên host nào và truy cập thông qua ip của host đó. Do đó ta cần expose port của container sang port của host.
+
+![image](https://github.com/quan1997ap/Backend-app-note/assets/38683698/44629d62-8861-4712-a201-c46f975a1ebf)
+
 
 The -d flag (short for --detach) runs the container in the background. The -p flag (short for --publish) creates a port mapping between the host and the container. The -p flag take a string value in the format of HOST:CONTAINER, where HOST is the address on the host, and CONTAINER is the port on the container. The command shown here publishes the container’s port 3000 to 127.0.0.1:3000 (localhost:3000) on the host. Without the port mapping, you wouldn’t be able to access the application from the host.
 
