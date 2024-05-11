@@ -8,6 +8,7 @@
 ### **2. Docker**
 > * [Install](https://github.com/quan1997ap/Backend-app-note/wiki/Install-docker-desktop)
 > * [Dockerfile config](https://github.com/quan1997ap/Backend-app-note/wiki/Dockerfile-config)
+> * [Dockerfile config - Expose](https://github.com/quan1997ap/Backend-app-note/wiki/T%E1%BA%A1o-docker-image-v%E1%BB%9Bi-ch%E1%BB%89-d%E1%BA%ABn-l%E1%BB%87nh-EXPOSE)
 > * [Các bước sử dụng docker ( Tóm tắt )](https://github.com/quan1997ap/Backend-app-note/wiki/C%C3%A1c-b%C6%B0%E1%BB%9Bc-s%E1%BB%AD-d%E1%BB%A5ng-docker-(-T%C3%B3m-t%E1%BA%AFt-))
 > * [Docker-single-app](https://github.com/quan1997ap/Backend-app-note/wiki/Docker-single-app)
 > * [Multi container apps - Config ](https://github.com/quan1997ap/Backend-app-note/wiki/1.-Multi-container-apps)
