@@ -21,6 +21,7 @@ Build + run docker: https://docs.docker.com/get-started/02_our_app/#build-the-ap
 - FROM : Sử dụng nodejs version 18 để build 
 - WORKDIR : cd vào Trong thư mục app của container 
 - COPY . . : COPY <src> <dest> Copy từ ngoài vào trong container 
+(VD COPY . /usr/src/app là copy từ thư mục hiện tại vào trong thư mục  /usr/src/app của container )
 - RUN : Chạy lệnh. Nhập 1 mảng => cách nhau dấu cách ["node", "src/index.js"] => "node src/index.js" 
 - EXPOSE : mở port 3000 của container thông với 3000 của máy hiện tại
 
