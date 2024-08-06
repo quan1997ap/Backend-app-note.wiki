@@ -13,7 +13,6 @@ https://viblo.asia/p/cicd-p1-install-jenkins-with-docker-XL6lA6zp5ek
 
 
 ### 3.Active jenkin
-
 ![image](https://github.com/user-attachments/assets/1e738729-e205-4965-8154-bbeedaffabca)
 
 ![image](https://github.com/user-attachments/assets/400bd6d1-07c1-48cd-9bf4-b483b0c60fa6)
@@ -27,4 +26,6 @@ docker exec -it 78fbd15603e5 /bin/bash
 cat /var/jenkins_home/secrets/initialAdminPassword
 ```
 
+### 4.Kết quả
+![image](https://github.com/user-attachments/assets/5b356fea-8e54-422b-854f-43feb71f6777)
 
