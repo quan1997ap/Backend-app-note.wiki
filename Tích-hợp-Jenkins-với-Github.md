@@ -13,11 +13,17 @@ https://viblo.asia/p/cicd-p1-install-jenkins-with-docker-XL6lA6zp5ek
 ![image](https://github.com/user-attachments/assets/400bd6d1-07c1-48cd-9bf4-b483b0c60fa6)
 
 ```
+// 1. Xem danh sách container
 docker ps
-// access vào jenkin
+
+// 2. Access vào jenkin
 docker exec -it 78fbd15603e5 /bin/bash
-// lấy password
+
+// 3. Lấy password
 cat /var/jenkins_home/secrets/initialAdminPassword
+
+// 3. Exit docker container
+exit
 ```
 
 **1.3. Kết quả**
