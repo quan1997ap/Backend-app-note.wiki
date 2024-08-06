@@ -22,6 +22,8 @@ docker exec -it 78fbd15603e5 /bin/bash
 // 3. Lấy password
 cat /var/jenkins_home/secrets/initialAdminPassword
 
+=> 20744e5e2ecd4a2d8641364063e743d9
+
 // 3. Exit docker container
 exit
 ```
