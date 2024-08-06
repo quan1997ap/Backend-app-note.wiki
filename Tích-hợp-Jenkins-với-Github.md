@@ -1,0 +1,1 @@
+Tích hợp Jenkins với Github: https://www.youtube.com/watch?v=vaOROl_HYYs
