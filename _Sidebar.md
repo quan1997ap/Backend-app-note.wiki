@@ -25,6 +25,9 @@
 
 ### **5. AWS**
 
+### **5. Jenkins**
+> * [Jenkin là gì](https://github.com/quan1997ap/Backend-app-note/wiki/Jenkin)
+> * [Tích hợp Jenkins với Github](https://github.com/quan1997ap/Backend-app-note/wiki/T%C3%ADch-h%E1%BB%A3p-Jenkins-v%E1%BB%9Bi-Github)
 
 ### **6. Software**
 > * [Xshell](https://drive.google.com/file/d/1j2gXCs_2AqU5leFc7rb0TLUFVBtBBClK/view?usp=sharing)
