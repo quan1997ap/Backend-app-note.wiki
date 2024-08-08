@@ -40,5 +40,9 @@ Public local host 8080 ra internet để github có thể truy cập đc
 Cách tích hợp: 
 https://github.com/quan1997ap/angular-app-note/wiki/S%E1%BB%AD-d%E1%BB%A5ng-ngrok-cho-d%E1%BB%B1-%C3%A1n-t%E1%BB%AB-localhost-ra-ngo%C3%A0i-internet
 
+## 3.ngrok setting jenkin github web hook
+
+https://d2d4-118-70-184-62.ngrok-free.app/github-webhook/
+
 
 
