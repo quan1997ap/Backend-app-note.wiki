@@ -41,8 +41,8 @@ Cách tích hợp:
 https://github.com/quan1997ap/angular-app-note/wiki/S%E1%BB%AD-d%E1%BB%A5ng-ngrok-cho-d%E1%BB%B1-%C3%A1n-t%E1%BB%AB-localhost-ra-ngo%C3%A0i-internet
 
 ## 4.ngrok setting jenkin github web hook
-
 https://d2d4-118-70-184-62.ngrok-free.app/github-webhook/
+
 
 ## 5. Login jenkin
 ```
@@ -52,4 +52,6 @@ fullname: os_rikkei_quannt2
 Jenkins URL https://d2d4-118-70-184-62.ngrok-free.app/
 ```
 
+## 6. Install jenkin
+https://github.com/jenkinsci/docker/blob/master/README.md
 
