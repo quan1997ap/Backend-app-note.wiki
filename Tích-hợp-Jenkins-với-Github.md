@@ -29,13 +29,17 @@ https://d2d4-118-70-184-62.ngrok-free.app/github-webhook/
 ## 1.3 Setup jenkin 
 
 **Chọn new item**
+
 ![image](https://github.com/user-attachments/assets/096f3aaa-5f29-4b60-89f4-8018e9b7609e)
 
 **Nhập tên + Chọn free style**
+
 ![image](https://github.com/user-attachments/assets/af3c7161-c90c-4ce3-8299-38d242097059)
 
 
 **Nhập Mô tả  và thông tin webhook + Nhánh**
+
 ![image](https://github.com/user-attachments/assets/c9da0553-998a-4825-85e6-66c4476803f4)
 
-![image](https://github.com/user-attachments/assets/1304dd9e-7d01-46d4-b924-bc06ea23997f)
+![image](https://github.com/user-attachments/assets/1749f005-1e68-4084-bb28-005ac8e1cf19)
+
