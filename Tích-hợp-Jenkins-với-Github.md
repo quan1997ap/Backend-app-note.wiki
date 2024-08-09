@@ -41,5 +41,13 @@ https://d2d4-118-70-184-62.ngrok-free.app/github-webhook/
 
 ![image](https://github.com/user-attachments/assets/c9da0553-998a-4825-85e6-66c4476803f4)
 
+Source Code Management => Git => Repository URL
+
 ![image](https://github.com/user-attachments/assets/1749f005-1e68-4084-bb28-005ac8e1cf19)
+
+
+Build Triggers => GitHub hook trigger for GITScm polling
+
+![image](https://github.com/user-attachments/assets/24293253-00b7-410a-a328-26116af426e0)
+
 
