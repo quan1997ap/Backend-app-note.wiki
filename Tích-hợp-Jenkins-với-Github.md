@@ -51,3 +51,15 @@ Build Triggers => GitHub hook trigger for GITScm polling
 ![image](https://github.com/user-attachments/assets/24293253-00b7-410a-a328-26116af426e0)
 
 
+
+## 1.4 Build và check kết quả
+
+![image](https://github.com/user-attachments/assets/6b2753df-2e3d-4a87-a82f-49bb2848284e)
+![image](https://github.com/user-attachments/assets/68bfd3e6-4aa1-409a-9dd3-b04cbdb038cd)
+
+
+```
+docker exec -it cfac0fbcd332 /bin/bash
+cd /var/jenkins_home/workspace/
+```
+Kiểm tra code đã được pull về chưa?
