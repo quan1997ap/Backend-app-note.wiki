@@ -1,10 +1,14 @@
-Tích hợp Jenkins với Github: https://www.youtube.com/watch?v=vaOROl_HYYs
-
-
 ## 1. Instal jenkin
+https://github.com/jenkinsci/docker/blob/master/README.md
+
 
 **1.1. Setup jenkin**
-https://viblo.asia/p/cicd-p1-install-jenkins-with-docker-XL6lA6zp5ek
+https://hub.docker.com/r/jenkins/jenkins
+```
+```
+```
+docker run -p 8080:8080 -p 50000:50000 --restart=on-failure -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts-jdk17
+```
 
 
 **1.2. Active jenkin**
