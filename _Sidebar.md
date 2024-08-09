@@ -27,6 +27,7 @@
 
 ### **5. Jenkins**
 > * [Jenkin là gì](https://github.com/quan1997ap/Backend-app-note/wiki/Jenkin)
+> * [Install Jenkin](https://github.com/quan1997ap/Backend-app-note/wiki/Instal-jenkin)
 > * [Tích hợp Jenkins với Github](https://github.com/quan1997ap/Backend-app-note/wiki/T%C3%ADch-h%E1%BB%A3p-Jenkins-v%E1%BB%9Bi-Github)
 
 ### **6. Software**
