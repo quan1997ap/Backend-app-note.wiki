@@ -39,3 +39,16 @@ exit
 
 **1.3. Kết quả**
 ![image](https://github.com/user-attachments/assets/5b356fea-8e54-422b-854f-43feb71f6777)
+
+
+
+## 1.4. Login jenkin
+```
+username: quannt2
+password: 12345678aA@
+fullname: os_rikkei_quannt2
+Jenkins URL https://d2d4-118-70-184-62.ngrok-free.app/
+```
+
+## 1.5. Reload jenkin
+http://localhost:8080/safeRestart
