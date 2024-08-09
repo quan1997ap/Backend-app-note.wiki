@@ -1,7 +1,7 @@
-## 1. Instal jenkin
+# 1. Instal jenkin
 
 
-**1.1. Setup jenkin**
+## 1.1. Setup jenkin
 
 **pull image**: https://hub.docker.com/r/jenkins/jenkins
 ```
@@ -14,7 +14,7 @@ docker run -p 8080:8080 -p 50000:50000 --restart=on-failure -v jenkins_home:/var
 ```
 
 
-**1.2. Active jenkin**
+## 1.2. Active jenkin
 
 ```
 // 1. Xem danh sách container
@@ -37,7 +37,7 @@ exit
 ![image](https://github.com/user-attachments/assets/400bd6d1-07c1-48cd-9bf4-b483b0c60fa6)
 
 
-**1.3. Kết quả**
+## 1.3. Kết quả
 ![image](https://github.com/user-attachments/assets/5b356fea-8e54-422b-854f-43feb71f6777)
 
 
