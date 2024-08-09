@@ -1,20 +1,19 @@
 ## 1. Instal jenkin
-https://github.com/jenkinsci/docker/blob/master/README.md
-
 
 **1.1. Setup jenkin**
-https://hub.docker.com/r/jenkins/jenkins
+
+**pull image**: https://hub.docker.com/r/jenkins/jenkins
 ```
+docker pull jenkins/jenkins:lts-jdk17
 ```
+
+**run container**: https://github.com/jenkinsci/docker/blob/master/README.md
 ```
 docker run -p 8080:8080 -p 50000:50000 --restart=on-failure -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts-jdk17
 ```
 
 
 **1.2. Active jenkin**
-![image](https://github.com/user-attachments/assets/1e738729-e205-4965-8154-bbeedaffabca)
-
-![image](https://github.com/user-attachments/assets/400bd6d1-07c1-48cd-9bf4-b483b0c60fa6)
 
 ```
 // 1. Xem danh sách container
@@ -31,6 +30,11 @@ cat /var/jenkins_home/secrets/initialAdminPassword
 // 3. Exit docker container
 exit
 ```
+
+![image](https://github.com/user-attachments/assets/1e738729-e205-4965-8154-bbeedaffabca)
+
+![image](https://github.com/user-attachments/assets/400bd6d1-07c1-48cd-9bf4-b483b0c60fa6)
+
 
 **1.3. Kết quả**
 ![image](https://github.com/user-attachments/assets/5b356fea-8e54-422b-854f-43feb71f6777)
