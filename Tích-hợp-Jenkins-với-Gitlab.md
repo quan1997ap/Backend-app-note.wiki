@@ -7,3 +7,37 @@ https://news.cloud365.vn/ci-cd-phan-3-huong-dan-tich-hop-jenkins-va-gitlab/
 
 ### Bước 5: Cấu hình Credentials tại Plugin Gitlab
 ![image](https://github.com/user-attachments/assets/b01fe3d6-126e-4127-8920-57018414df89)
+
+
+
+```
+
+Bước 1: Khởi tạo Repo
+Bước 2: Tạo gitlab user + gen Accesss token ( Scope API )
+ + Token gitlab: glpat-A8CDZsNRB4MUErCPFhQA
+
+Bước 3: Tạo mới User Gitlab trên Jenkins
+ - Create user
+ - Login -> Manage Jenkin -> Configure
+   + API Token -> Add new token
+   + Token jenkin:  112c64ed46b277392a6c5e682c759cb96b
+
+Bước 4: Install gitlab plugin cho jenkin
+
+Bước 5: Cấu hình Credential
+Manage Jenkins => Configure System => Gitlab
+ - GitLab connection 
+    + Gitlab host Url:  https://gitlab.com
+    + Credential =>  Add => Jenkin => Khái báo Credentials Gitlab mới ( Kind gitlab token )
+       Note: Để xoá Credential : https://d2d4-118-70-184-62.ngrok-free.app/manage/credentials/store/system/domain/_/
+    + Chọn Credentials chọn GitLab API token (GitLab API token)
+    + Test connection
+    + Save
+
+Bước 6: Tạo Pipe
+ - New Item => Chọn loại Pipeline
+ - Tab General 
+   + Chọn Discard old builds + Nhập Max # of builds to keep: 5
+   + GitLab Connection => Chọn connection đã tạo ở Bước 5
+   + Build Triggers => Build when a change is pushed to GitLab. GitLab webhook URL: https://d2d4-118-70-184-62.ngrok-free.app/project/Gitlab-webhook-2
+```
