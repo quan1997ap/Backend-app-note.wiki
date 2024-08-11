@@ -12,6 +12,7 @@ https://news.cloud365.vn/ci-cd-phan-3-huong-dan-tich-hop-jenkins-va-gitlab/
 
 ```
 
+
 Bước 1: Khởi tạo Repo
 Bước 2: Tạo gitlab user + gen Accesss token ( Scope API )
  + Token gitlab: glpat-A8CDZsNRB4MUErCPFhQA
@@ -40,4 +41,13 @@ Bước 6: Tạo Pipe
    + Chọn Discard old builds + Nhập Max # of builds to keep: 5
    + GitLab Connection => Chọn connection đã tạo ở Bước 5
    + Build Triggers => Build when a change is pushed to GitLab. GitLab webhook URL: https://d2d4-118-70-184-62.ngrok-free.app/project/Gitlab-webhook-2
+
+ - Advanced Project Options
+   + Pipeline script from SCM
+   + SCM chọn Git 
+   + Repositories > Repository URL => https://gitlab.com/quan1997ap/webhook-2
+
+Bước 7: Cấu hình webhook
+ - URL : http://quan1997ap:glpat-A8CDZsNRB4MUErCPFhQA@gitlab.com/project/webhook-2
+ - Trigger: chọn Push events và Merge request events
 ```
