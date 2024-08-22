@@ -14,3 +14,7 @@ CD là viết tắt của Continuous Delivery
 ```
 
 https://locker.io/vi/blog/toi-uu-hoa-ci-cd-cho-jenkins
+
+
+## Jenkin pile syntax
+![image](https://github.com/user-attachments/assets/1d5a95e2-8bd7-4e6d-ba4e-3bec3852ada3)
