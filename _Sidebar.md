@@ -30,6 +30,7 @@
 > * [Install Jenkin](https://github.com/quan1997ap/Backend-app-note/wiki/Instal-jenkin)
 > * [Tích hợp Jenkins với Github](https://github.com/quan1997ap/Backend-app-note/wiki/T%C3%ADch-h%E1%BB%A3p-Jenkins-v%E1%BB%9Bi-Github)
 > * [Tích hợp Jenkins với Gitlab](https://github.com/quan1997ap/Backend-app-note/wiki/T%C3%ADch-h%E1%BB%A3p-Jenkins-v%E1%BB%9Bi-Gitlab)
+> * [Build remotely](https://github.com/quan1997ap/Backend-app-note/wiki/Jenkin-remote-(-Call-build-qua-API-))
 
 ### **6. Software**
 > * [Xshell](https://drive.google.com/file/d/1j2gXCs_2AqU5leFc7rb0TLUFVBtBBClK/view?usp=sharing)
